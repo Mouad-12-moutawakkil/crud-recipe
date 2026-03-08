@@ -1,0 +1,256 @@
+{
+  "recettes": [
+    {
+      "id": "1",
+      "image": "/images/couscous.jpg",
+      "nom": "Couscous",
+      "pays": "Maroc",
+      "description": "Le couscous est un plat traditionnel d'Afrique du Nord à base de semoule de blé accompagnée de légumes, de pois chiches et de viande. Il est souvent servi lors des repas familiaux et des grandes occasions.",
+      "ingredients": [
+        "500g de semoule de couscous",
+        "400g d'agneau",
+        "2 carottes",
+        "2 courgettes",
+        "1 oignon",
+        "Pois chiches",
+        "Épices (ras el hanout, sel, poivre)"
+      ],
+      "etapes": [
+        "Faire revenir l'oignon et la viande dans une marmite.",
+        "Ajouter les légumes coupés et les épices.",
+        "Couvrir d'eau et laisser cuire.",
+        "Préparer la semoule à la vapeur.",
+        "Servir la semoule avec les légumes et la viande."
+      ]
+    },
+    {
+      "id": "2",
+      "image": "/images/pizza.jpg",
+      "nom": "Pizza Margherita",
+      "pays": "Italie",
+      "description": "La pizza Margherita est une pizza classique italienne garnie de sauce tomate, de mozzarella et de basilic frais.",
+      "ingredients": [
+        "Pâte à pizza",
+        "Sauce tomate",
+        "Mozzarella",
+        "Basilic frais",
+        "Huile d'olive"
+      ],
+      "etapes": [
+        "Étaler la pâte à pizza.",
+        "Ajouter la sauce tomate.",
+        "Disposer la mozzarella.",
+        "Cuire au four à 220°C pendant 12 minutes.",
+        "Ajouter le basilic et un filet d'huile d'olive."
+      ]
+    },
+    {
+      "id": "3",
+      "image": "/images/tacos.jpg",
+      "nom": "Tacos",
+      "pays": "Mexique",
+      "description": "Les tacos sont un plat mexicain populaire composé de tortillas garnies de viande, légumes et sauces.",
+      "ingredients": [
+        "Tortillas",
+        "Bœuf haché",
+        "Tomates",
+        "Laitue",
+        "Fromage râpé",
+        "Sauce salsa"
+      ],
+      "etapes": [
+        "Cuire le bœuf haché avec des épices.",
+        "Chauffer les tortillas.",
+        "Ajouter la viande et les légumes.",
+        "Parsemer de fromage.",
+        "Servir avec la sauce salsa."
+      ]
+    },
+    {
+      "id": "4",
+      "image": "/images/sushi.jpg",
+      "nom": "Sushi",
+      "pays": "Japon",
+      "description": "Le sushi est un plat japonais composé de riz vinaigré accompagné de poisson cru ou de légumes.",
+      "ingredients": [
+        "Riz à sushi",
+        "Vinaigre de riz",
+        "Saumon cru",
+        "Feuilles de nori",
+        "Wasabi"
+      ],
+      "etapes": [
+        "Cuire le riz et ajouter le vinaigre.",
+        "Étaler le riz sur la feuille de nori.",
+        "Ajouter le saumon.",
+        "Rouler le sushi.",
+        "Couper en morceaux et servir."
+      ]
+    },
+    {
+      "id": "5",
+      "image": "/images/burger.jpg",
+      "nom": "Burger",
+      "pays": "États-Unis",
+      "description": "Le burger est un sandwich populaire composé d'un steak haché, de fromage et de légumes dans un pain.",
+      "ingredients": [
+        "Pain burger",
+        "Steak haché",
+        "Fromage cheddar",
+        "Laitue",
+        "Tomate",
+        "Sauce burger"
+      ],
+      "etapes": [
+        "Cuire le steak haché.",
+        "Griller légèrement le pain.",
+        "Ajouter le fromage sur le steak chaud.",
+        "Assembler avec la laitue et la tomate.",
+        "Ajouter la sauce et refermer le burger."
+      ]
+    },
+    {
+      "id": "6",
+      "image": "/images/paella.jpg",
+      "nom": "Paella",
+      "pays": "Espagne",
+      "description": "La paella est un plat espagnol à base de riz, de fruits de mer et d'épices comme le safran.",
+      "ingredients": [
+        "Riz",
+        "Crevettes",
+        "Moules",
+        "Poulet",
+        "Poivrons",
+        "Safran"
+      ],
+      "etapes": [
+        "Faire revenir le poulet.",
+        "Ajouter les légumes et les fruits de mer.",
+        "Incorporer le riz.",
+        "Ajouter de l'eau et le safran.",
+        "Laisser cuire jusqu'à absorption."
+      ]
+    },
+    {
+      "id": "7",
+      "image": "/images/ratatouille.jpg",
+      "nom": "Ratatouille",
+      "pays": "France",
+      "description": "La ratatouille est un plat traditionnel français composé de légumes mijotés.",
+      "ingredients": [
+        "Aubergine",
+        "Courgette",
+        "Tomates",
+        "Poivrons",
+        "Oignon",
+        "Herbes de Provence"
+      ],
+      "etapes": [
+        "Couper les légumes.",
+        "Faire revenir l'oignon.",
+        "Ajouter les légumes.",
+        "Assaisonner avec les herbes.",
+        "Laisser mijoter 30 minutes."
+      ]
+    },
+    {
+      "id": "8",
+      "image": "/images/padthai.jpg",
+      "nom": "Pad Thaï",
+      "pays": "Thaïlande",
+      "description": "Le Pad Thaï est un plat thaïlandais composé de nouilles sautées avec des crevettes et des légumes.",
+      "ingredients": [
+        "Nouilles de riz",
+        "Crevettes",
+        "Œufs",
+        "Cacahuètes",
+        "Sauce tamarin"
+      ],
+      "etapes": [
+        "Cuire les nouilles.",
+        "Faire sauter les crevettes.",
+        "Ajouter les œufs.",
+        "Incorporer les nouilles et la sauce.",
+        "Servir avec les cacahuètes."
+      ]
+    },
+    {
+      "id": "9",
+      "image": "/images/biryani.jpg",
+      "nom": "Biryani",
+      "pays": "Inde",
+      "description": "Le biryani est un plat de riz épicé cuisiné avec de la viande et des épices indiennes.",
+      "ingredients": [
+        "Riz basmati",
+        "Poulet",
+        "Yaourt",
+        "Curcuma",
+        "Coriandre"
+      ],
+      "etapes": [
+        "Mariner le poulet avec les épices.",
+        "Cuire le riz séparément.",
+        "Faire revenir le poulet.",
+        "Mélanger avec le riz.",
+        "Laisser mijoter quelques minutes."
+      ]
+    },
+    {
+      "id": "10",
+      "image": "/images/pho.jpg",
+      "nom": "Pho",
+      "pays": "Vietnam",
+      "description": "Le pho est une soupe vietnamienne traditionnelle à base de bouillon, de nouilles et de bœuf.",
+      "ingredients": [
+        "Bouillon de bœuf",
+        "Nouilles de riz",
+        "Bœuf",
+        "Coriandre",
+        "Gingembre"
+      ],
+      "etapes": [
+        "Préparer le bouillon avec les épices.",
+        "Cuire les nouilles.",
+        "Ajouter le bœuf finement tranché.",
+        "Verser le bouillon chaud.",
+        "Servir avec des herbes fraîches."
+      ]
+    },
+    {
+      "id": "e01d",
+      "nom": "ae",
+      "pays": "aeazeaz",
+      "image": "azeae",
+      "description": "azeaeae",
+      "ingredients": [
+        "azeeaea"
+      ],
+      "etapes": [
+        "azeaeaeaeza"
+      ]
+    },
+    {
+      "id": "3333",
+      "nom": "sdqdDSQDSQ",
+      "pays": "SDFSDF",
+      "image": "SDFSFDS",
+      "description": "SDFSFDSF",
+      "ingredients": [
+        "SDFSFSDFDF"
+      ],
+      "etapes": [
+        "SDFFFSDFSFSD"
+      ]
+    },
+    {
+      "id": "99999",
+      "nom": "azeaeazeaecc",
+      "pays": "caeaceazce",
+      "image": "caeceaeczae",
+      "description": "caecazececaz",
+      "ingredients": "caececaecaeca",
+      "etapes": "cazecaececececa"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
