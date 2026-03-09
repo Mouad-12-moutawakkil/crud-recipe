@@ -12,6 +12,16 @@ const Admin = () => {
       .catch(error => console.error(error))
   }, [])
 
+  const handleDelete = (id) => {
+    if (window.confirm('Êtes-vous sûr de vouloir supprimer cette recette ?')) {
+      axios.delete(`http://localhost:3000/recettes/${id}`)
+        .then(() => {
+          setRecettes(recettes.filter(recette => recette.id !== id));
+        })
+        .catch(error => console.error(error));
+    }
+  };
+
   return (
     <div className="admin-page">
       <h1 className="admin-title">Admin</h1>
@@ -36,9 +46,9 @@ const Admin = () => {
                 <td>{recette.nom}</td>
                 <td>{recette.pays}</td>
                 <td className="action-buttons">
-                  <button className="btn view-btn" onClick={() => navigate(`/read/${recette.id}`)}>Voir</button>
+                  <button className="btn view-btn" onClick={() => navigate(`/read/${recette.id}`, { state: { recette } })}>Voir</button>
                   <button className="btn edit-btn" onClick={() => navigate(`/update/${recette.id}`)}>Modifier</button>
-                  <button className="btn delete-btn" >Supprimer</button>
+                  <button className="btn delete-btn" onClick={() => handleDelete(recette.id)} >Supprimer</button>
                 </td>
               </tr>
             ))}

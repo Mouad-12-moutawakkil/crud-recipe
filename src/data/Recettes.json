@@ -1,10 +1,9 @@
 {
   "recettes": [
     {
-      "id": "1",
-      "image": "/images/couscous.jpg",
-      "nom": "Couscous",
+      "nom": "Couscous marocci",
       "pays": "Maroc",
+      "image": "/images/couscous.jpg",
       "description": "Le couscous est un plat traditionnel d'Afrique du Nord à base de semoule de blé accompagnée de légumes, de pois chiches et de viande. Il est souvent servi lors des repas familiaux et des grandes occasions.",
       "ingredients": [
         "500g de semoule de couscous",
@@ -21,7 +20,8 @@
         "Couvrir d'eau et laisser cuire.",
         "Préparer la semoule à la vapeur.",
         "Servir la semoule avec les légumes et la viande."
-      ]
+      ],
+      "id": "1"
     },
     {
       "id": "2",
@@ -215,41 +215,6 @@
         "Verser le bouillon chaud.",
         "Servir avec des herbes fraîches."
       ]
-    },
-    {
-      "id": "e01d",
-      "nom": "ae",
-      "pays": "aeazeaz",
-      "image": "azeae",
-      "description": "azeaeae",
-      "ingredients": [
-        "azeeaea"
-      ],
-      "etapes": [
-        "azeaeaeaeza"
-      ]
-    },
-    {
-      "id": "3333",
-      "nom": "sdqdDSQDSQ",
-      "pays": "SDFSDF",
-      "image": "SDFSFDS",
-      "description": "SDFSFDSF",
-      "ingredients": [
-        "SDFSFSDFDF"
-      ],
-      "etapes": [
-        "SDFFFSDFSFSD"
-      ]
-    },
-    {
-      "id": "99999",
-      "nom": "azeaeazeaecc",
-      "pays": "caeaceazce",
-      "image": "caeceaeczae",
-      "description": "caecazececaz",
-      "ingredients": "caececaecaeca",
-      "etapes": "cazecaececececa"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
